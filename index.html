@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hướng Dẫn Prompt AI</title>
+    <meta
+      name="description"
+      content="Hướng dẫn chi tiết cách viết prompt AI hiệu quả cho ChatGPT, Grok, Claude, Gemini..."
+    />
+    <style>
+      :root {
+        --primary: #6366f1;
+      }
+      body {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+        color: #1e2937;
+        line-height: 1.6;
+      }
+      header {
+        background: linear-gradient(135deg, #4f46e5, #6366f1);
+        color: white;
+        padding: 3rem 0;
+        text-align: center;
+      }
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      h1 {
+        font-size: 2.8rem;
+        margin: 0 0 1rem 0;
+      }
+      h2 {
+        color: var(--primary);
+        border-bottom: 3px solid #e0e7ff;
+        padding-bottom: 10px;
+      }
+      .card {
+        background: white;
+        border-radius: 12px;
+        padding: 25px;
+        margin: 20px 0;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+      .example {
+        background: #f8fafc;
+        border-left: 5px solid #6366f1;
+        padding: 15px;
+        font-family: monospace;
+        white-space: pre-wrap;
+      }
+      footer {
+        text-align: center;
+        padding: 40px 0;
+        background: #1e2937;
+        color: #94a3b8;
+        margin-top: 50px;
+      }
+      nav {
+        position: sticky;
+        top: 0;
+        background: white;
+        padding: 15px 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+      }
+      .link-menu {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #4f46e5;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="container" style="text-align: center">
+        <a class="link-menu" href="#">Trang chủ</a>
+        <a class="link-menu" href="#kythuat">Kỹ Thuật</a>
+        <a class="link-menu" href="#vi-du">Ví Dụ</a>
+        <a class="link-menu" href="#faq">FAQ</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="container">
+        <h1>🚀 Hướng Dẫn Prompt AI</h1>
+        <p style="font-size: 1.3rem">
+          Học cách viết prompt "thần thánh" để AI trả lời chính xác và sáng tạo
+          hơn
+        </p>
+      </div>
+    </header>
+
+    <div class="container">
+      <section id="kythuat">
+        <h2>1. Các Kỹ Thuật Prompt Cơ Bản</h2>
+        <div class="card">
+          <ul>
+            <li>
+              <strong>Role Prompting</strong>: Giao vai cho AI (Bạn là chuyên
+              gia marketing 10 năm kinh nghiệm...)
+            </li>
+            <li>
+              <strong>Chain of Thought (CoT)</strong>: Yêu cầu AI suy nghĩ từng
+              bước
+            </li>
+            <li>
+              <strong>Few-shot Prompting</strong>: Đưa ví dụ trước khi hỏi
+            </li>
+            <li>
+              <strong>Clear & Specific</strong>: Tránh mơ hồ, đưa yêu cầu chi
+              tiết
+            </li>
+            <li>
+              <strong>Output Format</strong>: Chỉ định định dạng đầu ra (bảng,
+              JSON, danh sách...)
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="vi-du">
+        <h2>2. Ví Dụ Prompt Hay</h2>
+
+        <div class="card">
+          <h3>Prompt Cơ Bản → Prompt Siêu Hay</h3>
+          <p><strong>Bad:</strong> Viết bài về AI</p>
+          <p><strong>Good:</strong></p>
+          <div class="example">
+            Bạn là chuyên gia Content Marketing có 10 năm kinh nghiệm. Hãy viết
+            1 bài blog dài 800-1000 từ về "Tương lai của Prompt Engineering năm
+            2026" với giọng văn chuyên nghiệp, dễ hiểu. Cấu trúc bài viết gồm: -
+            Mở đầu thu hút - 5 xu hướng chính - Thách thức và cơ hội - Kết luận
+            + lời khuyên thực tế Sử dụng bullet points và bảng so sánh khi cần.
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>3. Prompt Templates Hay Nhất</h2>
+        <div class="card">
+          <h3>Template Phân Tích</h3>
+          <div class="example">
+            Phân tích [chủ đề] theo 4 góc độ: 1. Ưu điểm 2. Nhược điểm 3. Cơ hội
+            4. Rủi ro Giải thích từng phần một cách logic và khách quan.
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>FAQ - Câu Hỏi Thường Gặp</h2>
+        <div class="card">
+          <h3>
+            Câu hỏi 1: Làm sao để AI không bị "hallucinate" (bịa thông tin)?
+          </h3>
+          <p>
+            → Thêm câu: "Chỉ sử dụng thông tin chính xác, nếu không chắc chắn
+            thì nói rõ là không biết."
+          </p>
+
+          <h3>Câu hỏi 2: Prompt dài có tốt hơn không?</h3>
+          <p>
+            → Đúng trong hầu hết trường hợp, miễn là rõ ràng và có cấu trúc.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p>Website demo cho bài tập AEO/AIEO • 2026</p>
+      <p>Made with ❤️ cho việc học Prompt Engineering</p>
+    </footer>
+  </body>
+</html>
